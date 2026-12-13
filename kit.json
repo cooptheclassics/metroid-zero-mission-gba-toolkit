@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "metroid-zero-mission-gba-toolkit",
+  "name": "Metroid: Zero Mission Co-op Kit",
+  "system": "Game Boy Advance",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Zebes together",
+  "requirements": "Metroid: Zero Mission USA v1.0 ROM, Game Boy Advance emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/metroid-zero-mission-gba-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
